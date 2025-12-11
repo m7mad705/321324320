@@ -1,0 +1,26 @@
+{
+    "bot_token": "MTQ0ODQyMjY4NzQzNjE3NzUzOQ.GE_E5u.mD3P76ZVbA-iFvOOM9qXZuoqJNxVzG7CN8S8yE",
+    "commands_channel_id": 1448442056929312923,
+    "stock_channel_id": 1448423836360900638,
+    "quick_menu_channel_id": 1448453873936371712,
+    "logs_channel_id": 1448437241448890389,
+    "guild_id": 1228594564521005116,
+    "admin_role_id": "1270119416251547668",
+    "products": {
+        "QX 1": {
+            "role_id": 1288749639855509615,
+            "file_url": "لايوجد"
+        },
+        "QX 2": {
+            "role_id": 1279382664389857380,
+            "file_url": "لايوجد"
+        },
+        "QX 3": {
+            "role_id": 1288748987846758431,
+            "file_url": "لايوجد"
+        }
+    },
+    "commands_menu_message_id": "1448448226171555933",
+    "stock_message_id": "1448448233826156564",
+    "quick_menu_message_id": "1448454079608262852"
+}

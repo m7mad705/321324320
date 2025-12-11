@@ -1,0 +1,20 @@
+{
+    "QXTOP6XfJqoszEL79": {
+        "product_type": "QX 1",
+        "role_id": 1288749639855509615,
+        "file_url": "لايوجد",
+        "created_at": "2025-12-10T23:03:11.844721+00:00Z",
+        "used_by": "752565537451540481",
+        "used_at": "2025-12-10T23:07:40.498081+00:00Z",
+        "suspended": false
+    },
+    "QXTOPUYtiqeBOhJn6": {
+        "product_type": "QX 2",
+        "role_id": 1279382664389857380,
+        "file_url": "لايوجد",
+        "created_at": "2025-12-10T23:03:33.845193+00:00Z",
+        "used_by": null,
+        "used_at": null,
+        "suspended": false
+    }
+}
